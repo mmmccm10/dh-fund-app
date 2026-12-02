@@ -28,7 +28,7 @@ With the default settings the app shows the same numbers as the notebook.
 |---|---|
 | `app.py` | The Streamlit app (inputs, charts, tables) |
 | `.streamlit/config.toml` | Colours of the app |
-| `assets/nova_logo.png` | The Nova SBE logo shown in the top bar (from novasbe.unl.pt) |
+| `assets/nova_logo.svg` | The Nova SBE logo shown in the top bar (from novasbe.unl.pt) |
 | `strategy.py` | The configuration and all calculation functions, identical to the notebook |
 | `requirements.txt` | Python packages the app needs |
 
