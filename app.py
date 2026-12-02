@@ -41,7 +41,8 @@ BOND_NAMES = {"SYBD.DE": ("SPDR 0–3 Year Euro Corporate", "Short maturities"),
               "CC4.PA": ("Amundi Euro Corporate ESG", "All maturities")}
 # Links shown in the footer. Leave a link empty to hide it.
 LINKS = {"Notebook (Google Colab)": "https://colab.research.google.com/drive/1eLGHgRuFtqpd0ZAGR2zTLixFGEb2M6n4",
-         "Source code (GitHub)": ""}
+         "Source code (GitHub)": "https://github.com/mmmccm10/dh-fund-app",
+         "Live app": "https://dh-fund-nova.streamlit.app"}
 
 
 def logo_html():
@@ -174,7 +175,7 @@ p.intro {{ font-size: 19px; line-height: 1.55; color: {INK}; max-width: 820px; m
    then the word in spaced capitals with a small descriptor. Everything sits on the square's bottom edge. */
 .dhl {{ display: flex; align-items: stretch; gap: 0.26em; margin: 0; padding: 0; font-size: clamp(64px, 8.2vw, 116px); line-height: 1;
         animation: rise 1s cubic-bezier(.2,.7,.2,1) both; }}
-.hero h1.dhl {{ font-size: clamp(60px, 8.2vw, 116px); letter-spacing: 0; line-height: 1; }}
+.hero .dhl {{ font-size: clamp(60px, 8.2vw, 116px); letter-spacing: 0; line-height: 1; flex-direction: row; flex-wrap: nowrap; }}
 .dhl i, .dhl em {{ font-style: normal; white-space: nowrap; }}
 .dhl .sq {{ position: relative; width: 1.95em; height: 1.95em; background: {BRAND}; color: {ON_BRAND}; display: flex; align-items: center;
             justify-content: center; flex: none; padding: 0; font-family: {SERIF}; font-weight: 500; font-size: 0.8em; letter-spacing: -0.02em;
@@ -542,7 +543,7 @@ st.markdown(f"""
 <div class="hero">
   <div>
     <p class="eyebrow">2270 Financial Modeling &nbsp;·&nbsp; {GROUP}</p>
-    <h1 class="dhl" aria-label="{FUND_NAME}"><i class="sq">{FUND_BOLD}</i><em class="w"><i class="n">{FUND_LIGHT}</i><i class="t">Portugal · Golden Visa</i></em></h1>
+    <div class="dhl" role="heading" aria-level="1" aria-label="{FUND_NAME}"><i class="sq">{FUND_BOLD}</i><em class="w"><i class="n">{FUND_LIGHT}</i><i class="t">Portugal · Golden Visa</i></em></div>
     <p class="lead">Portugal's ten largest listed companies and euro investment-grade corporate bonds, in one
     rules-based portfolio built for the Golden Visa fund route.</p>
     <div class="members">{"".join(f"<span><b>{m}</b></span>" for m in MEMBERS)}</div>
